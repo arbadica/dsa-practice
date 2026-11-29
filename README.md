@@ -60,6 +60,7 @@
 | [0217-contains-duplicate](https://github.com/arbadica/dsa-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/arbadica/dsa-practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/arbadica/dsa-practice/tree/master/0268-missing-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/arbadica/dsa-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/arbadica/dsa-practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0705-design-hashset](https://github.com/arbadica/dsa-practice/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/arbadica/dsa-practice/tree/master/0706-design-hashmap) |
@@ -140,6 +141,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/arbadica/dsa-practice/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/arbadica/dsa-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/arbadica/dsa-practice/tree/master/1189-maximum-number-of-balloons) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -155,6 +157,7 @@
 | [0125-valid-palindrome](https://github.com/arbadica/dsa-practice/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/arbadica/dsa-practice/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/arbadica/dsa-practice/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/arbadica/dsa-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0680-valid-palindrome-ii](https://github.com/arbadica/dsa-practice/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/arbadica/dsa-practice/tree/master/0709-to-lower-case) |
 | [1189-maximum-number-of-balloons](https://github.com/arbadica/dsa-practice/tree/master/1189-maximum-number-of-balloons) |
@@ -287,4 +290,8 @@
 | ------- |
 | [0705-design-hashset](https://github.com/arbadica/dsa-practice/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/arbadica/dsa-practice/tree/master/0706-design-hashmap) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/arbadica/dsa-practice/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
