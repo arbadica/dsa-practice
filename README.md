@@ -32,6 +32,7 @@
 | [0283-move-zeroes](https://github.com/arbadica/dsa-practice/tree/master/0283-move-zeroes) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/arbadica/dsa-practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/arbadica/dsa-practice/tree/master/0540-single-element-in-a-sorted-array) |
+| [0560-subarray-sum-equals-k](https://github.com/arbadica/dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/arbadica/dsa-practice/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/arbadica/dsa-practice/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/arbadica/dsa-practice/tree/master/0706-design-hashmap) |
@@ -62,6 +63,7 @@
 | [0268-missing-number](https://github.com/arbadica/dsa-practice/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/arbadica/dsa-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/arbadica/dsa-practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0560-subarray-sum-equals-k](https://github.com/arbadica/dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/arbadica/dsa-practice/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/arbadica/dsa-practice/tree/master/0706-design-hashmap) |
 | [1189-maximum-number-of-balloons](https://github.com/arbadica/dsa-practice/tree/master/1189-maximum-number-of-balloons) |
@@ -251,6 +253,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/arbadica/dsa-practice/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/arbadica/dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/arbadica/dsa-practice/tree/master/1480-running-sum-of-1d-array) |
 ## String Matching
 |  |
