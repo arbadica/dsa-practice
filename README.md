@@ -179,6 +179,7 @@
 | [0709-to-lower-case](https://github.com/arbadica/dsa-practice/tree/master/0709-to-lower-case) |
 | [1189-maximum-number-of-balloons](https://github.com/arbadica/dsa-practice/tree/master/1189-maximum-number-of-balloons) |
 | [1768-merge-strings-alternately](https://github.com/arbadica/dsa-practice/tree/master/1768-merge-strings-alternately) |
+| [1844-replace-all-digits-with-characters](https://github.com/arbadica/dsa-practice/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/arbadica/dsa-practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2942-find-words-containing-character](https://github.com/arbadica/dsa-practice/tree/master/2942-find-words-containing-character) |
 | [3884-first-matching-character-from-both-ends](https://github.com/arbadica/dsa-practice/tree/master/3884-first-matching-character-from-both-ends) |
