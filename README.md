@@ -50,6 +50,7 @@
 | [1550-three-consecutive-odds](https://github.com/arbadica/dsa-practice/tree/master/1550-three-consecutive-odds) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/arbadica/dsa-practice/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1929-concatenation-of-array](https://github.com/arbadica/dsa-practice/tree/master/1929-concatenation-of-array) |
+| [2022-convert-1d-array-into-2d-array](https://github.com/arbadica/dsa-practice/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/arbadica/dsa-practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/arbadica/dsa-practice/tree/master/2256-minimum-average-difference) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/arbadica/dsa-practice/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -262,6 +263,7 @@
 | [0054-spiral-matrix](https://github.com/arbadica/dsa-practice/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/arbadica/dsa-practice/tree/master/0073-set-matrix-zeroes) |
 | [0867-transpose-matrix](https://github.com/arbadica/dsa-practice/tree/master/0867-transpose-matrix) |
+| [2022-convert-1d-array-into-2d-array](https://github.com/arbadica/dsa-practice/tree/master/2022-convert-1d-array-into-2d-array) |
 ## Simulation
 |  |
 | ------- |
@@ -269,6 +271,7 @@
 | [0258-add-digits](https://github.com/arbadica/dsa-practice/tree/master/0258-add-digits) |
 | [0867-transpose-matrix](https://github.com/arbadica/dsa-practice/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/arbadica/dsa-practice/tree/master/1929-concatenation-of-array) |
+| [2022-convert-1d-array-into-2d-array](https://github.com/arbadica/dsa-practice/tree/master/2022-convert-1d-array-into-2d-array) |
 | [3360-stone-removal-game](https://github.com/arbadica/dsa-practice/tree/master/3360-stone-removal-game) |
 ## Timsort
 |  |
