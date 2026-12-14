@@ -28,6 +28,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/arbadica/dsa-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/arbadica/dsa-practice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/arbadica/dsa-practice/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/arbadica/dsa-practice/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/arbadica/dsa-practice/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/arbadica/dsa-practice/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/arbadica/dsa-practice/tree/master/0238-product-of-array-except-self) |
@@ -270,6 +271,7 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/arbadica/dsa-practice/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/arbadica/dsa-practice/tree/master/0073-set-matrix-zeroes) |
+| [0200-number-of-islands](https://github.com/arbadica/dsa-practice/tree/master/0200-number-of-islands) |
 | [0867-transpose-matrix](https://github.com/arbadica/dsa-practice/tree/master/0867-transpose-matrix) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/arbadica/dsa-practice/tree/master/2022-convert-1d-array-into-2d-array) |
 ## Simulation
@@ -362,4 +364,16 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/arbadica/dsa-practice/tree/master/0287-find-the-duplicate-number) |
+## Depth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/arbadica/dsa-practice/tree/master/0200-number-of-islands) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/arbadica/dsa-practice/tree/master/0200-number-of-islands) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/arbadica/dsa-practice/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
