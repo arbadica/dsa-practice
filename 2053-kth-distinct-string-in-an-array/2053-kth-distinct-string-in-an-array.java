@@ -14,9 +14,6 @@ class Solution {
                 arr[a++] = num;
             }
         }
-if (k <= a) {
-        return arr[k - 1]; 
-    }
-    return "";
+    return k <= a?arr[k - 1]:"";
     }
 }
