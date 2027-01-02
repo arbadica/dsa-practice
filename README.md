@@ -90,6 +90,7 @@
 | [0705-design-hashset](https://github.com/arbadica/dsa-practice/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/arbadica/dsa-practice/tree/master/0706-design-hashmap) |
 | [1189-maximum-number-of-balloons](https://github.com/arbadica/dsa-practice/tree/master/1189-maximum-number-of-balloons) |
+| [1796-second-largest-digit-in-a-string](https://github.com/arbadica/dsa-practice/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/arbadica/dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/arbadica/dsa-practice/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/arbadica/dsa-practice/tree/master/3731-find-missing-elements) |
@@ -202,6 +203,7 @@
 | [0709-to-lower-case](https://github.com/arbadica/dsa-practice/tree/master/0709-to-lower-case) |
 | [1189-maximum-number-of-balloons](https://github.com/arbadica/dsa-practice/tree/master/1189-maximum-number-of-balloons) |
 | [1768-merge-strings-alternately](https://github.com/arbadica/dsa-practice/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/arbadica/dsa-practice/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/arbadica/dsa-practice/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/arbadica/dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/arbadica/dsa-practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
